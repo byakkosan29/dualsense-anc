@@ -1,4 +1,13 @@
 <!doctype html>
+<!--
+  FILE NOTE
+  What: A one-file browser lab (no build, no server) that listens to your microphone, shows the live level, waveform and
+  spectrum, and runs a simulated FxLMS adaptive filter on generated test data (the "ANC" part). Used to check whether the
+  microphones of a DualSense controller or headset can be heard by the browser.
+  Careful: the DSP output is for monitoring inside the page only and must never be routed to a headset or speaker.
+  Microphone access needs an HTTPS page (or localhost); a file opened from disk may be blocked by Chrome.
+  Everything (style, page, script) is in this file. Keep it dependency free.
+-->
 <html lang="en">
 <head>
 <meta charset="utf-8">
